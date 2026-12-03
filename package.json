@@ -1,10 +1,1 @@
-{
-  "name": "name-the-final-boss",
-  "version": "1.0.0",
-  "type": "module",
-  "license": "MIT",
-  "scripts": {
-    "start": "node main.ts",
-    "test": "node test.mjs"
-  }
-}
+{"license":"MIT","name":"name-the-final-boss","private":true,"scripts":{"start":"node main.ts","test":"node test.mjs"},"type":"module","version":"1.0.0"}
