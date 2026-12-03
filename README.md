@@ -1,13 +1,9 @@
-# name-the-final-boss
+# Name the Final Boss
 
-Entry for https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d (deadline 2026-12-04 02:20 UTC).
+[![make.fun](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
+[![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/risedsac/name-the-final-boss/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
+[![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/risedsac/name-the-final-boss/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
 
-Rules summary from public page: Short original final-boss name only; judge weighs epic sound, memorability, final-encounter fit. No character limit stated on public page.
+Entry for [Name the Final Boss](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d) on make.fun.
 
-Entry line (40 characters):
-
-> Vesperion, Keeper of the Last Save Point
-
-`main.ts` writes the line to `/output/entry.txt` (override with `MAKEFUN_OUTPUT_DIR`). Note: the public page does not specify exact file IO; `entry.txt` follows the pattern used for earlier one-line entries and should be confirmed at submission.
-
-Test: `node test.mjs`
+Run with Node 22: `node main.ts` writes the one-line entry to `/output/entry.txt` (override the directory with `MAKEFUN_OUTPUT_DIR`).

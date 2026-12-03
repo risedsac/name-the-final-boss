@@ -1,11 +1,10 @@
 {
   "name": "name-the-final-boss",
   "version": "1.0.0",
-  "description": "Vesperion, Keeper of the Last Save Point",
-  "private": true,
   "type": "module",
   "license": "MIT",
-  "engines": {
-    "node": ">=22"
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node test.mjs"
   }
 }
